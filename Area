@@ -1,0 +1,9 @@
+import streamlit as st
+
+st.title("Area of a Circle")
+
+radius = st.number_input("Enter the radius:", min_value=0.0)
+
+if st.button("Calculate"):
+    area = 3.14 * radius * radius
+    st.success(f"Area of the circle = {area}")
